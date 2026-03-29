@@ -1,0 +1,24 @@
+spec_version: 1
+plugin:
+  id: plugin-authoring-compiler
+  name: plugin-authoring-compiler
+  version: 0.1.0
+  summary: Cross-platform plugin authoring, import, normalization, review, and release preparation for Codex and Claude.
+authors:
+  - name: KyeongSoo Yoo
+skills:
+  public: []
+targets:
+  platforms:
+    codex:
+      enabled: true
+    claude:
+      enabled: true
+  marketplaces:
+    codex:
+      enabled: true
+    claude:
+      enabled: true
+release:
+  stage: draft
+  review_required: true

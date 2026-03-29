@@ -65,6 +65,8 @@ The source of truth is a single plugin spec, not platform manifests.
 
 Platform-specific files may be migration inputs, but they should end up as generated outputs managed from the canonical spec.
 
+In v1, declared public skills are platform-neutral in the canonical spec and apply to every enabled platform target.
+
 ### 2. Self-Contained at Runtime
 
 Shipped plugin releases should work from bundled registry data and internal scripts.

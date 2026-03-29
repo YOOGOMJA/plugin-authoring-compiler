@@ -1,0 +1,24 @@
+spec_version: 1
+plugin:
+  id: minimal-plugin
+  name: Minimal Plugin
+  version: 0.1.0
+  summary: Minimal neutral plugin fixture for compiler contract validation.
+authors:
+  - name: Example Maintainer
+skills:
+  public: []
+targets:
+  platforms:
+    codex:
+      enabled: true
+    claude:
+      enabled: true
+  marketplaces:
+    codex:
+      enabled: true
+    claude:
+      enabled: true
+release:
+  stage: draft
+  review_required: true
