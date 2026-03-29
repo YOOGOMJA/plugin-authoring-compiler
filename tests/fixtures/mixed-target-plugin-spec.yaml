@@ -1,0 +1,27 @@
+spec_version: 1
+plugin:
+  id: mixed-target-plugin
+  name: Mixed Target Plugin
+  version: 0.1.0
+  summary: Positive fixture with one public skill and explicit disabled targets.
+authors:
+  - name: Example Maintainer
+skills:
+  public:
+    - id: plugin-review
+      path: skills/plugin-review
+      summary: Review a canonical plugin spec for compatibility and release readiness.
+targets:
+  platforms:
+    codex:
+      enabled: true
+    claude:
+      enabled: false
+  marketplaces:
+    codex:
+      enabled: true
+    claude:
+      enabled: false
+release:
+  stage: draft
+  review_required: true

@@ -1,0 +1,22 @@
+spec_version: 1
+plugin:
+  id: invalid-plugin
+  name: Invalid Plugin
+  version: 0.1.0
+  summary: Invalid fixture proving that omitted target declarations are rejected.
+authors:
+  - name: Example Maintainer
+skills:
+  public: []
+targets:
+  platforms:
+    codex:
+      enabled: true
+    claude:
+      enabled: true
+  marketplaces:
+    codex:
+      enabled: true
+release:
+  stage: draft
+  review_required: true

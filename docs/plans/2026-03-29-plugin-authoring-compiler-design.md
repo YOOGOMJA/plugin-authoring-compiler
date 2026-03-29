@@ -75,6 +75,8 @@ Keep the public skill surface small.
 - `plugin-review`
 - `plugin-release`
 
+For v1, canonical public skills are declared once in `plugin.spec.yaml` and are emitted to every enabled platform target. Platform-specific public-skill divergence is deferred to a future contract version.
+
 These skills orchestrate internal scripts and bundled registry data.
 
 ### Internal Scripts
